@@ -37,7 +37,8 @@ Date:3.09.2026
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1600" height="742" alt="1 2 img" src="https://github.com/user-attachments/assets/db88e67d-af7c-423d-bfe7-b2d84bcd787f" />
+ <img width="1917" height="943" alt="Screenshot 2026-12-05 104508" src="https://github.com/user-attachments/assets/6c1ff53b-fd8a-422d-96d4-b7e5c2d126f0" />
+
  <img width="1013" height="712" alt="Screenshot 2026-11-21 110106" src="https://github.com/user-attachments/assets/04c4ae06-9521-479d-a730-2aafd12dfb64" />
 
 
